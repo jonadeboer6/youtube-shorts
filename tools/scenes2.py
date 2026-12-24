@@ -92,7 +92,7 @@ def tall(cfg,it,seen,out):
     for i in range(n):
         t=i/R.FPS;e=R.ease((t-.5)/(it['dur']*.55));s=s0*(s1/s0)**e
         if it.get('intro'):s=s1*(1.05-.03*t);e=1
-        px=210*(1-e)+80*e;xc=px+(150*(1-e)+34*e)+s*hw
+        px=210*(1-e)+80*e;xc=px+(150*(1-e)+max(34,W*.54-80-s1*hw)*e)+s*hw
         if it.get('intro'):xc=W/2
         im=wide.crop((int(14*t),0,int(14*t)+W,H));M=Image.new('L',(W*N,SH*N));d=ImageDraw.Draw(M)
         tr=lambda q:[(float(np.clip((xc+x*s)*N,-9e6,9e6)),float(np.clip((gy-y*s-y0)*N,-9e6,9e6))) for x,y in q]
@@ -122,15 +122,15 @@ def tall(cfg,it,seen,out):
                     a=np.zeros((H,W));a[max(TOP,int(sea)):int(gy)+1]=.62;im.paste((18,95,165),(0,0),Image.fromarray((a*255).astype('uint8')))
                     if sea>TOP:
                         w=ImageDraw.Draw(im);X=np.arange(0,W+8,8);w.line([(int(x),sea+3*np.sin(x*.05+t*3)) for x in X],fill=(215,240,255),width=4)
-                        if e>.9:R.text(w,(W-40,sea-30),'SEA LEVEL',R.F(34),(215,240,255),'rm',5)
-        im.paste(gr,(0,gy),None if False else Image.new('L',(W,H),255).crop((0,0,W,H))) if False else im.paste(gr.crop((0,gy,W,H)),(0,gy))
+                        if e>.9 and not it.get('intro'):R.text(w,(W-40,sea-30),'SEA LEVEL',R.F(34),(215,240,255),'rm',5)
+        im.paste(gr.crop((0,gy,W,H)),(0,gy))
         d=ImageDraw.Draw(im)
         if not it.get('intro'):
             u=1.75*s
             if u>14:
                 k=Image.new('RGBA',(int(u*N*.9)+8,int(u*N*1.15)+8));kd=ImageDraw.Draw(k);R_person(kd,k.width/2,k.height-4,u*N);k=k.resize((k.width//N,k.height//N),1);im.paste(k,(int(px-k.width/2),int(gy-k.height+2)),k);d=ImageDraw.Draw(im)
             else:d.ellipse((px-4,gy-8,px+4,gy),fill=(255,90,60))
-            R.text(d,(max(px,75),gy+(34 if it.get('note') and t<1.6 else 34)),'YOU',R.F(38),(255,215,90),s=5)
+            R.text(d,(max(px,75),gy+34 if u>14 else gy-36),'YOU',R.F(38),(255,215,90),s=5)
             R.text(d,(W-45,400),f'{h*e:,.0f} m',R.F(92),(255,255,255),'rm',9)
         R.overlay(im,cfg,it,seen,t);p.stdin.write(im.tobytes())
     p.stdin.close();assert p.wait()==0
