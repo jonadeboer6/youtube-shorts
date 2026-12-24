@@ -1,0 +1,115 @@
+{
+ "title": [
+  "Ranking Deepest",
+  "Places On Earth"
+ ],
+ "color": [
+  80,
+  200,
+  255
+ ],
+ "order": [
+  3,
+  5,
+  2,
+  4,
+  1
+ ],
+ "intro": {
+  "text": "Deepest Places",
+  "say": "Today, we're ranking the deepest places on Earth!"
+ },
+ "items": [
+  {
+   "rank": 5,
+   "name": "Deepest dive pool",
+   "depth": 60,
+   "kind": "pool",
+   "marks": [
+    [
+     20,
+     "Normal scuba depth: ~20 m"
+    ]
+   ],
+   "note": "Deep Dive Dubai\nThere's a sunken city inside",
+   "say": "Number five, Deep Dive Dubai. A swimming pool sixty meters deep, with a whole sunken city inside. Yes, a pool."
+  },
+  {
+   "rank": 4,
+   "name": "The Titanic",
+   "depth": 3800,
+   "kind": "sea",
+   "marks": [
+    [
+     330,
+     "Eiffel Tower"
+    ],
+    [
+     1000,
+     "Sunlight is gone"
+    ]
+   ],
+   "note": "About 3,800 m down\nTotal darkness",
+   "say": "Number four, the Titanic. Almost four kilometers down, in total darkness. Sunlight gives up after the first one.",
+   "wreck": 1
+  },
+  {
+   "rank": 3,
+   "name": "Mponeng gold mine",
+   "depth": 4000,
+   "kind": "rock",
+   "marks": [
+    [
+     828,
+     "Burj Khalifa"
+    ],
+    [
+     2000,
+     "Halfway"
+    ]
+   ],
+   "note": "Up to 4 km deep\nThe rock is about 60°C",
+   "say": "Number three, the Mponeng gold mine in South Africa. Up to four kilometers deep, and the rock is so hot, they pump in ice to cool it."
+  },
+  {
+   "rank": 2,
+   "name": "Challenger Deep",
+   "depth": 10935,
+   "kind": "sea",
+   "marks": [
+    [
+     3800,
+     "Titanic"
+    ],
+    [
+     8849,
+     "Mount Everest"
+    ]
+   ],
+   "note": "Drop Mount Everest in here\nIt's still 2 km underwater",
+   "say": "Number two, Challenger Deep. The deepest point in the ocean. Drop Mount Everest in here, and the top is still two kilometers underwater."
+  },
+  {
+   "rank": 1,
+   "name": "Kola Borehole",
+   "depth": 12262,
+   "kind": "rock",
+   "marks": [
+    [
+     4000,
+     "Deepest mine"
+    ],
+    [
+     8849,
+     "Mount Everest"
+    ],
+    [
+     10935,
+     "Deepest ocean"
+    ]
+   ],
+   "note": "12,262 m deep\nOnly as wide as a dinner plate",
+   "say": "And number one, the Kola borehole in Russia. Over twelve kilometers straight down, but only as wide as a dinner plate. Would you look inside?"
+  }
+ ]
+}

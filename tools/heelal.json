@@ -1,0 +1,100 @@
+{
+ "title": [
+  "Ranking Biggest Things",
+  "In The Universe"
+ ],
+ "color": [
+  170,
+  130,
+  255
+ ],
+ "ref": "milky",
+ "order": [
+  4,
+  2,
+  5,
+  3,
+  1
+ ],
+ "intro": {
+  "text": "The Universe",
+  "dur": 1.7
+ },
+ "items": [
+  {
+   "rank": 5,
+   "name": "Andromeda",
+   "star": [
+    1.5,
+    [
+     150,
+     180,
+     255
+    ]
+   ],
+   "look": "galaxy",
+   "note": "1.5x wider than our galaxy\nAnd it's coming towards us",
+   "dur": 5.4
+  },
+  {
+   "rank": 4,
+   "name": "Alcyoneus",
+   "star": [
+    160,
+    [
+     255,
+     140,
+     90
+    ]
+   ],
+   "look": "jets",
+   "note": "160x wider\nA galaxy with giant radio jets",
+   "dur": 5.4
+  },
+  {
+   "rank": 3,
+   "name": "Laniakea",
+   "star": [
+    5200,
+    [
+     255,
+     200,
+     110
+    ]
+   ],
+   "look": "web",
+   "note": "5,200x wider\n100,000 galaxies. We live here.",
+   "dur": 5.4
+  },
+  {
+   "rank": 2,
+   "name": "The Great Wall",
+   "star": [
+    100000,
+    [
+     110,
+     220,
+     255
+    ]
+   ],
+   "look": "web",
+   "note": "Maybe 100,000x wider\nSome say it shouldn't exist",
+   "dur": 5.4
+  },
+  {
+   "rank": 1,
+   "name": "Observable Universe",
+   "star": [
+    930000,
+    [
+     200,
+     150,
+     255
+    ]
+   ],
+   "look": "universe",
+   "note": "930,000x wider\n93 BILLION light-years\nAnd that's only what we can see",
+   "dur": 8
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "title": [
+  "Ranking Fastest",
+  "Laps Around Earth"
+ ],
+ "color": [
+  90,
+  200,
+  255
+ ],
+ "order": [
+  4,
+  5,
+  2,
+  3,
+  1
+ ],
+ "intro": {
+  "text": "Fastest Laps",
+  "dur": 1.7
+ },
+ "items": [
+  {
+   "rank": 5,
+   "name": "Passenger jet",
+   "orbit": 0.0225,
+   "col": [
+    255,
+    255,
+    255
+   ],
+   "dur": 4.6,
+   "note": "900 km/h\nOne lap takes 44 hours"
+  },
+  {
+   "rank": 4,
+   "name": "SR-71 Blackbird",
+   "orbit": 0.0881,
+   "col": [
+    255,
+    120,
+    90
+   ],
+   "dur": 5,
+   "note": "3,530 km/h\nOne lap takes 11 hours"
+  },
+  {
+   "rank": 3,
+   "name": "Space Station",
+   "orbit": 0.65,
+   "col": [
+    255,
+    225,
+    90
+   ],
+   "dur": 5.4,
+   "note": "About 27,600 km/h\nOne lap every 90 minutes"
+  },
+  {
+   "rank": 2,
+   "name": "Parker Solar Probe",
+   "orbit": 17.2,
+   "col": [
+    255,
+    140,
+    40
+   ],
+   "dur": 5.4,
+   "note": "690,000 km/h\nFastest thing ever built"
+  },
+  {
+   "rank": 1,
+   "name": "Light",
+   "orbit": 26930,
+   "col": [
+    120,
+    220,
+    255
+   ],
+   "dur": 8,
+   "note": "7.5 laps every SECOND\nNothing in the universe\nis faster"
+  }
+ ]
+}

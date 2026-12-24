@@ -1,0 +1,209 @@
+{
+ "title": [
+  "Ranking Tallest",
+  "Things On Earth"
+ ],
+ "color": [
+  255,
+  170,
+  60
+ ],
+ "order": [
+  4,
+  5,
+  2,
+  3,
+  1
+ ],
+ "intro": {
+  "text": "Tallest Things",
+  "dur": 1.7
+ },
+ "items": [
+  {
+   "rank": 5,
+   "name": "Great Pyramid",
+   "tall": 139,
+   "kind": "pyramid",
+   "cols": [
+    [
+     232,
+     196,
+     130
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "sky": [
+    [
+     70,
+     145,
+     220
+    ],
+    [
+     250,
+     226,
+     180
+    ]
+   ],
+   "ground": [
+    214,
+    176,
+    112
+   ],
+   "dur": 5,
+   "note": "139 m tall\nBuilt 4,500 years ago"
+  },
+  {
+   "rank": 4,
+   "name": "Eiffel Tower",
+   "tall": 330,
+   "kind": "eiffel",
+   "cols": [
+    [
+     150,
+     105,
+     75
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "sky": [
+    [
+     75,
+     95,
+     175
+    ],
+    [
+     255,
+     190,
+     150
+    ]
+   ],
+   "ground": [
+    85,
+    125,
+    75
+   ],
+   "dur": 5.2,
+   "note": "330 m tall\nGrows up to 15 cm in summer"
+  },
+  {
+   "rank": 3,
+   "name": "Burj Khalifa",
+   "tall": 828,
+   "kind": "burj",
+   "cols": [
+    [
+     150,
+     180,
+     205
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "sky": [
+    [
+     40,
+     85,
+     165
+    ],
+    [
+     245,
+     205,
+     165
+    ]
+   ],
+   "ground": [
+    200,
+    175,
+    130
+   ],
+   "dur": 5.4,
+   "note": "828 m tall\nThe tallest building ever"
+  },
+  {
+   "rank": 2,
+   "name": "Mount Everest",
+   "tall": 8849,
+   "kind": "everest",
+   "cols": [
+    [
+     125,
+     120,
+     130
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "sky": [
+    [
+     18,
+     45,
+     115
+    ],
+    [
+     165,
+     205,
+     240
+    ]
+   ],
+   "ground": [
+    90,
+    95,
+    85
+   ],
+   "dur": 5.6,
+   "note": "8,849 m tall\nBut it's NOT number one"
+  },
+  {
+   "rank": 1,
+   "name": "Mauna Kea",
+   "tall": 10210,
+   "kind": "kea",
+   "cols": [
+    [
+     135,
+     95,
+     72
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "sky": [
+    [
+     25,
+     75,
+     165
+    ],
+    [
+     190,
+     225,
+     250
+    ]
+   ],
+   "ground": [
+    60,
+    52,
+    45
+   ],
+   "dur": 8,
+   "note": "Over 10,200 m from base to top\nMost of it is hidden\nunder the ocean"
+  }
+ ]
+}

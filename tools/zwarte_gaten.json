@@ -1,0 +1,99 @@
+{
+ "title": [
+  "Ranking Scariest",
+  "Black Hole Sizes"
+ ],
+ "color": [
+  255,
+  140,
+  30
+ ],
+ "order": [
+  4,
+  2,
+  5,
+  3,
+  1
+ ],
+ "items": [
+  {
+   "rank": 5,
+   "name": "Sagittarius A*",
+   "hole": 1,
+   "star": [
+    18,
+    [
+     255,
+     150,
+     60
+    ]
+   ],
+   "note": "18x wider than our Sun\nThe one in OUR galaxy",
+   "say": "Number five, Sagittarius A star. It sits in the middle of our own galaxy, and honestly, it's tiny compared to the rest."
+  },
+  {
+   "rank": 4,
+   "name": "Andromeda's",
+   "hole": 1,
+   "star": [
+    600,
+    [
+     120,
+     170,
+     255
+    ]
+   ],
+   "note": "About 600x wider\nIt's heading towards us",
+   "say": "Number four, the black hole in Andromeda. About six hundred times wider than our Sun, and that whole galaxy is moving towards us."
+  },
+  {
+   "rank": 3,
+   "name": "M87*",
+   "hole": 1,
+   "star": [
+    27600,
+    [
+     255,
+     120,
+     40
+    ]
+   ],
+   "note": "About 27,000x wider\nFirst one ever photographed",
+   "say": "Number three, M eighty-seven star. The first black hole we ever photographed. Our planets would all fit inside."
+  },
+  {
+   "rank": 2,
+   "name": "TON 618",
+   "hole": 1,
+   "star": [
+    280000,
+    [
+     255,
+     90,
+     160
+    ]
+   ],
+   "note": "Up to 280,000x wider\nLight needs 15 days to cross it",
+   "say": "Number two, TON six eighteen. This thing may be so wide that light would need about two weeks to cross it."
+  },
+  {
+   "rank": 1,
+   "name": "Phoenix A",
+   "hole": 1,
+   "star": [
+    424000,
+    [
+     255,
+     60,
+     40
+    ]
+   ],
+   "note": "Maybe 420,000x wider\nLight needs 3 WEEKS to cross it",
+   "say": "And number one, Phoenix A. Its size is only an estimate, but it could weigh as much as a hundred billion suns. Which one scares you most?"
+  }
+ ],
+ "intro": {
+  "text": "Black Hole Sizes",
+  "say": "Today, we're ranking the scariest black hole sizes!"
+ }
+}

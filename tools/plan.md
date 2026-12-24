@@ -1,0 +1,62 @@
+# YouTube Shorts-plan: rankingkanaal met eigen beeld
+
+## Short 1: klaar om te uploaden
+- Bestand: `short_01_star_sizes.mp4` (30 sec, verticaal)
+- Titel: **Ranking Most Insane Star Sizes 😳 (#1 is unreal)**
+- Beschrijving: *Which star surprised you most? Sizes are estimates, and #1 is still debated by astronomers. #space #stars #shorts*
+- Eerste reactie, zelf vastzetten: *Light needs almost 9 hours to go around #1. What should I rank next?*
+
+**Spreek zelf de voice-over in** (Engels, in afspeelvolgorde):
+1. "Number four, Rigel. Almost eighty times wider than our Sun. Mercury would barely fit outside it."
+2. "Number two, VY Canis Majoris. Put it where the Sun is, and Jupiter is gone."
+3. "Number five, Arcturus. Looks huge, but honestly? This is the baby of the list."
+4. "Number three, Betelgeuse. You can see this one from your backyard, and it would swallow Mars."
+5. "And number one, Stephenson 2-18. Scientists still argue about its size, but if they're right, light itself needs almost nine hours to go around it."
+
+## 14 ideeën
+Regel: 5 tot 7 plekken, titel in twee regels, kernwoord in kleur, #1 altijd als laatste.
+
+**Kan ik volledig voor je maken met animaties**
+1. Ranking Most Insane / Star Sizes (klaar)
+2. Ranking Scariest / Black Hole Sizes
+3. Ranking Deepest / Places On Earth
+4. Ranking Fastest / Animals vs Usain Bolt
+5. Ranking Tallest / Things Ever Built
+6. Ranking Longest / Falls In The Solar System
+7. Ranking Loudest / Sounds Ever Recorded
+8. Ranking Craziest / Planet Gravity Jumps
+
+**Jij filmt, ik monteer**
+
+9. Ranking Weirdest / Dutch Snacks (proef ze en geef je mening)
+10. Ranking Hardest / Bottle Flip Shots
+11. Ranking Funniest / Friend Reactions (met toestemming)
+12. Ranking Worst / Dollar Store Gadgets
+13. Ranking Most Satisfying / Kitchen Tests
+14. Ranking Hardest / Parkour Beginner Moves (alleen veilig)
+
+## Eerste twee weken
+- Elke dag 1 Short, op een vaste tijd.
+- Kijk na 7 en 14 Shorts in YouTube Studio naar "Bekeken vs. weggeveegd" en de gemiddelde kijkduur.
+- Maak meer van de 2 beste onderwerpen en stop met de slechtste.
+
+## Checklist per Short
+- [ ] Korte intro van 2 tot 3 seconden: "Today, we're ranking..."
+- [ ] Beeld is zelf gemaakt, of je hebt toestemming
+- [ ] Je eigen stem of mening zit erin
+- [ ] 5 tot 7 plekken, volgorde geschud, #1 als laatste
+- [ ] Titel in twee regels met gekleurd kernwoord
+
+## Uploadteksten
+| Short | Titel | Beschrijving |
+|---|---|---|
+| 1 | Ranking Most Insane Star Sizes 😳 (#1 is unreal) | Which star surprised you most? Sizes are estimates. #space #stars #shorts |
+| 2 | Ranking Scariest Black Hole Sizes 😨 (#1 is unreal) | Which one scares you most? Sizes are estimates. #space #blackhole #shorts |
+| 3 | Ranking Deepest Places On Earth 😱 (#1 isn't the ocean) | Would you look inside #1? #ocean #earth #shorts |
+| 4 | Ranking Craziest Space Jumps 🧑‍🚀 (never jump on #1) | Based on a 50 cm jump on Earth. #space #gravity #shorts |
+
+## Al gebruikte onderwerpen
+1 star sizes, 2 black hole sizes, 3 deepest places, 4 space jumps, 5 biggest things in the universe, 6 moon replacements, 7 planet sizes, 8 fastest laps around Earth, 9 tallest things on Earth
+
+## Eerste cijfers (24 dec 2026)
+Star sizes zonder stem 842, met stem 492, black holes met stem 310.

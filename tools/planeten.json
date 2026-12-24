@@ -1,0 +1,106 @@
+{
+ "title": [
+  "Ranking Most Insane",
+  "Planet Sizes"
+ ],
+ "color": [
+  90,
+  230,
+  140
+ ],
+ "ref": "earth",
+ "order": [
+  3,
+  5,
+  2,
+  4,
+  1
+ ],
+ "intro": {
+  "text": "Planet Sizes",
+  "dur": 1.7
+ },
+ "items": [
+  {
+   "rank": 5,
+   "name": "Neptune",
+   "star": [
+    3.9,
+    [
+     70,
+     120,
+     245
+    ]
+   ],
+   "look": "planet",
+   "bands": 0.5,
+   "note": "Almost 4x wider than Earth\nWinds faster than sound",
+   "dur": 5.4
+  },
+  {
+   "rank": 4,
+   "name": "Saturn",
+   "star": [
+    9.1,
+    [
+     225,
+     195,
+     140
+    ]
+   ],
+   "look": "planet",
+   "bands": 1,
+   "ring": 1,
+   "note": "9x wider than Earth\nLight enough to float on water",
+   "dur": 5.4
+  },
+  {
+   "rank": 3,
+   "name": "Jupiter",
+   "star": [
+    11,
+    [
+     215,
+     165,
+     120
+    ]
+   ],
+   "look": "planet",
+   "bands": 1.6,
+   "note": "11x wider than Earth\n1,300 Earths fit inside",
+   "dur": 5.4
+  },
+  {
+   "rank": 2,
+   "name": "WASP-17b",
+   "star": [
+    21,
+    [
+     170,
+     90,
+     200
+    ]
+   ],
+   "look": "planet",
+   "bands": 0.8,
+   "note": "About 20x wider than Earth\nIt orbits its star BACKWARDS",
+   "dur": 5.4
+  },
+  {
+   "rank": 1,
+   "name": "HAT-P-67b",
+   "star": [
+    23.4,
+    [
+     255,
+     110,
+     80
+    ]
+   ],
+   "look": "planet",
+   "bands": 0.7,
+   "note": "About 23x wider than Earth\nPuffier than a marshmallow",
+   "dur": 8
+  }
+ ]
+}

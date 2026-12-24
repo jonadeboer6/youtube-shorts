@@ -1,0 +1,94 @@
+{
+ "title": [
+  "Ranking Most Insane",
+  "Star Sizes"
+ ],
+ "order": [
+  4,
+  2,
+  5,
+  3,
+  1
+ ],
+ "items": [
+  {
+   "rank": 5,
+   "name": "Arcturus",
+   "star": [
+    25,
+    [
+     255,
+     150,
+     60
+    ]
+   ],
+   "dur": 5.5,
+   "note": "25x wider than our Sun\nLight needs 6 min to circle it",
+   "say": "Number five, Arcturus. Looks huge, but honestly, this is the baby of the list."
+  },
+  {
+   "rank": 4,
+   "name": "Rigel",
+   "star": [
+    79,
+    [
+     120,
+     170,
+     255
+    ]
+   ],
+   "dur": 5.5,
+   "note": "Almost 80x wider than our Sun\nAlmost fills Mercury's orbit",
+   "say": "Number four, Rigel. Almost eighty times wider than our Sun. It would nearly reach Mercury."
+  },
+  {
+   "rank": 3,
+   "name": "Betelgeuse",
+   "star": [
+    760,
+    [
+     255,
+     95,
+     45
+    ]
+   ],
+   "dur": 5.5,
+   "note": "About 760x wider\nIt would swallow Mars",
+   "say": "Number three, Betelgeuse. You can see this one from your backyard, and it would swallow Mars."
+  },
+  {
+   "rank": 2,
+   "name": "VY Canis Majoris",
+   "star": [
+    1420,
+    [
+     235,
+     60,
+     35
+    ]
+   ],
+   "dur": 5.5,
+   "note": "About 1,400x wider\nIt would swallow Jupiter",
+   "say": "Number two, V Y Canis Majoris. Put it where the Sun is, and Jupiter is gone."
+  },
+  {
+   "rank": 1,
+   "name": "Stephenson 2-18",
+   "star": [
+    2150,
+    [
+     210,
+     35,
+     30
+    ]
+   ],
+   "dur": 8,
+   "note": "Maybe 2,150x wider\nLight needs almost 9 HOURS\nto circle it",
+   "say": "And number one, Stephenson two eighteen. Scientists still argue about its size, but if they're right, light needs almost nine hours to go around it."
+  }
+ ],
+ "intro": {
+  "text": "Star Sizes",
+  "say": "Today, we're ranking the most insane star sizes!"
+ }
+}

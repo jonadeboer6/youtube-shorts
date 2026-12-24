@@ -1,0 +1,88 @@
+{
+ "title": [
+  "Ranking Scariest",
+  "Moon Replacements"
+ ],
+ "color": [
+  255,
+  215,
+  90
+ ],
+ "order": [
+  4,
+  5,
+  2,
+  3,
+  1
+ ],
+ "intro": {
+  "text": "New Moons",
+  "dur": 1.7
+ },
+ "items": [
+  {
+   "rank": 5,
+   "name": "Mars",
+   "moon": 1.95,
+   "col": [
+    215,
+    105,
+    65
+   ],
+   "note": "Twice as big as our Moon\nKinda cute",
+   "dur": 4.6
+  },
+  {
+   "rank": 4,
+   "name": "Neptune",
+   "moon": 14.2,
+   "col": [
+    70,
+    120,
+    245
+   ],
+   "bands": 0.5,
+   "note": "14x wider than our Moon\nBlue nights forever",
+   "dur": 5
+  },
+  {
+   "rank": 3,
+   "name": "Saturn",
+   "moon": 33.5,
+   "col": [
+    225,
+    195,
+    140
+   ],
+   "bands": 1,
+   "ring": 1,
+   "note": "The rings would stretch\nacross the sky",
+   "dur": 5.4
+  },
+  {
+   "rank": 2,
+   "name": "Jupiter",
+   "moon": 40.2,
+   "col": [
+    215,
+    165,
+    120
+   ],
+   "bands": 1.6,
+   "note": "40x wider than our Moon\nGiant tides. Bye beaches.",
+   "dur": 5.4
+  },
+  {
+   "rank": 1,
+   "name": "The Sun",
+   "moon": 400,
+   "col": [
+    255,
+    190,
+    60
+   ],
+   "note": "It's so big...\nEarth would be INSIDE it",
+   "dur": 8
+  }
+ ]
+}
