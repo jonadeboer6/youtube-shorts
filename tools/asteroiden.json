@@ -1,0 +1,229 @@
+{
+ "title": [
+  "Ranking Scariest",
+  "Asteroid Sizes"
+ ],
+ "color": [
+  255,
+  120,
+  60
+ ],
+ "order": [
+  4,
+  5,
+  3,
+  2,
+  1
+ ],
+ "intro": {
+  "text": "Asteroid Sizes",
+  "dur": 1.7
+ },
+ "items": [
+  {
+   "rank": 5,
+   "name": "Chelyabinsk",
+   "rock": 20,
+   "seed": 5,
+   "col": [
+    120,
+    105,
+    95
+   ],
+   "rough": 0.5,
+   "craters": 18,
+   "ref": "you",
+   "refh": 1.75,
+   "refc": [
+    0,
+    0,
+    0
+   ],
+   "refn": "YOU",
+   "heat": 1,
+   "sky": [
+    [
+     14,
+     24,
+     62
+    ],
+    [
+     205,
+     140,
+     120
+    ]
+   ],
+   "ground": [
+    190,
+    205,
+    225
+   ],
+   "dur": 5.4,
+   "note": "About 20 m wide\nInjured over 1,000 people\nin 2013"
+  },
+  {
+   "rank": 4,
+   "name": "Apophis",
+   "rock": 340,
+   "seed": 8,
+   "col": [
+    165,
+    125,
+    95
+   ],
+   "rough": 0.6,
+   "craters": 26,
+   "ref": "eiffel",
+   "refh": 330,
+   "refc": [
+    60,
+    48,
+    52
+   ],
+   "refn": "EIFFEL TOWER",
+   "heat": 1,
+   "sky": [
+    [
+     14,
+     16,
+     52
+    ],
+    [
+     150,
+     70,
+     85
+    ]
+   ],
+   "ground": [
+    52,
+    50,
+    66
+   ],
+   "dur": 5.4,
+   "note": "About 340 m wide\nFlies very close to Earth\nin 2029"
+  },
+  {
+   "rank": 3,
+   "name": "Bennu",
+   "rock": 490,
+   "seed": 12,
+   "col": [
+    105,
+    108,
+    120
+   ],
+   "rough": 0.75,
+   "craters": 34,
+   "ref": "eiffel",
+   "refh": 330,
+   "refc": [
+    60,
+    48,
+    52
+   ],
+   "refn": "EIFFEL TOWER",
+   "heat": 1,
+   "sky": [
+    [
+     10,
+     14,
+     46
+    ],
+    [
+     190,
+     95,
+     60
+    ]
+   ],
+   "ground": [
+    52,
+    48,
+    58
+   ],
+   "dur": 5.4,
+   "note": "About 490 m wide\nTiny chance of impact\nin 2182"
+  },
+  {
+   "rank": 2,
+   "name": "Dinosaur Killer",
+   "rock": 10000,
+   "seed": 21,
+   "col": [
+    130,
+    95,
+    80
+   ],
+   "rough": 0.6,
+   "craters": 45,
+   "ref": "eiffel",
+   "refh": 330,
+   "refc": [
+    60,
+    40,
+    44
+   ],
+   "refn": "EIFFEL TOWER",
+   "heat": 1.2,
+   "sky": [
+    [
+     20,
+     8,
+     28
+    ],
+    [
+     215,
+     85,
+     35
+    ]
+   ],
+   "ground": [
+    70,
+    46,
+    38
+   ],
+   "dur": 5.6,
+   "note": "At least 10 km wide\nEnded the dinosaurs\nBigger than Mount Everest"
+  },
+  {
+   "rank": 1,
+   "name": "Ceres",
+   "rock": 940000,
+   "seed": 33,
+   "col": [
+    150,
+    146,
+    142
+   ],
+   "rough": 0.25,
+   "craters": 150,
+   "ref": "everest",
+   "refh": 8849,
+   "refc": [
+    225,
+    235,
+    250
+   ],
+   "refn": "MOUNT EVEREST",
+   "heat": 0,
+   "sky": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "ground": [
+    40,
+    95,
+    150
+   ],
+   "dur": 8,
+   "note": "940 km wide\nSo big it's also\na dwarf planet"
+  }
+ ]
+}

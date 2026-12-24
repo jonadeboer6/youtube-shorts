@@ -115,8 +115,8 @@ def clip(cfg,it,seen,out):
         im=Image.new('RGB',(W,H));im.paste(Image.frombytes('RGB',(W,h),raw),(0,TOP));overlay(im,cfg,it,seen,i/FPS);p.stdin.write(im.tobytes())
     p.stdin.close();assert p.wait()==0;assert q.wait()==0
 def job(a):
-    import scenes,scenes2
-    next(f for k,f in(('star',star),('depth',scenes.depth),('jump',scenes.jump),('moon',scenes.moon),('orbit',scenes2.orbit),('tall',scenes2.tall),('clip',clip)) if k in a[1])(*a)
+    import scenes,scenes2,scenes3
+    next(f for k,f in(('star',star),('depth',scenes.depth),('jump',scenes.jump),('moon',scenes.moon),('orbit',scenes2.orbit),('tall',scenes2.tall),('rock',scenes3.rock),('clip',clip)) if k in a[1])(*a)
 def audio(cfg,items,path):
     sr=44100;parts=[]
     for it in items:
@@ -144,7 +144,7 @@ def main(c,out):
     if cfg.get('intro'):
         # intro gebruikt het beeld van het eerste item (clip) of van #1 (animatie)
         b=seq[0] if 'clip' in seq[0] else its[1]
-        seq.insert(0,{**{x:b[x] for x in('clip','start','star','hole','depth','kind','jump','ground','sky','look','bands','ring','moon','col','orbit','tall','cols') if x in b},'dur':2.5,**cfg['intro'],'rank':0,'name':'','intro':cfg['intro']['text']});k=1
+        seq.insert(0,{**{x:b[x] for x in('clip','start','star','hole','depth','kind','jump','ground','sky','look','bands','ring','moon','col','orbit','tall','cols','rock','seed','rough','craters','ref','refh','refc','refn','heat') if x in b},'dur':2.5,**cfg['intro'],'rank':0,'name':'','intro':cfg['intro']['text']});k=1
     with tempfile.TemporaryDirectory() as T:
         fs=[f'{T}/{i}.mp4' for i in range(len(seq))]
         with ProcessPoolExecutor(4) as p:list(p.map(job,[(cfg,it,set(cfg['order'][:max(0,i-k)]),fs[i]) for i,it in enumerate(seq)]))

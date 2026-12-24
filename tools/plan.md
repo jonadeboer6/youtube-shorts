@@ -56,7 +56,10 @@ Regel: 5 tot 7 plekken, titel in twee regels, kernwoord in kleur, #1 altijd als 
 | 4 | Ranking Craziest Space Jumps 🧑‍🚀 (never jump on #1) | Based on a 50 cm jump on Earth. #space #gravity #shorts |
 
 ## Al gebruikte onderwerpen
-1 star sizes, 2 black hole sizes, 3 deepest places, 4 space jumps, 5 biggest things in the universe, 6 moon replacements, 7 planet sizes, 8 fastest laps around Earth, 9 tallest things on Earth
+1 star sizes, 2 black hole sizes, 3 deepest places, 4 space jumps, 5 biggest things in the universe, 6 moon replacements, 7 planet sizes, 8 fastest laps around Earth, 9 tallest things on Earth, 10 asteroid sizes
 
 ## Eerste cijfers (24 dec 2026)
 Star sizes zonder stem 842, met stem 492, black holes met stem 310.
+
+## Beste animaties om te hergebruiken
+scenes3.py `rock` (asteroiden op ware grootte), scenes2.py `orbit` (aarde) en `tall` (hoogtes). Vaste posttijden: 13:00, 17:00, 21:00.
