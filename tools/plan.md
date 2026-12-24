@@ -63,3 +63,6 @@ Star sizes zonder stem 842, met stem 492, black holes met stem 310.
 
 ## Beste animaties om te hergebruiken
 scenes3.py `rock` (asteroiden op ware grootte), scenes2.py `orbit` (aarde) en `tall` (hoogtes). Vaste posttijden: 13:00, 17:00, 21:00.
+
+## Cijfers 24 dec 2026, 11:30
+Star sizes zonder stem 1327, star sizes met stem 1123, black holes 1029, deepest places 5, space jumps 8 (die twee zijn net nieuw). Weergaven lezen: pagina youtube.com/shorts/ID, zoek "views".
