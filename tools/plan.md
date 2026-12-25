@@ -65,7 +65,7 @@ Regel: 5 tot 7 plekken, titel in twee regels, kernwoord in kleur, #1 altijd als 
 | 4 | Ranking Craziest Space Jumps 🧑‍🚀 (never jump on #1) | Based on a 50 cm jump on Earth. #space #gravity #shorts |
 
 ## Al gebruikte onderwerpen
-1 star sizes, 2 black hole sizes, 3 deepest places, 4 space jumps, 5 biggest things in the universe, 6 moon replacements, 7 planet sizes, 8 fastest laps around Earth, 9 tallest things on Earth, 10 asteroid sizes
+1 star sizes, 2 black hole sizes, 3 deepest places, 4 space jumps, 5 biggest things in the universe, 6 moon replacements, 7 planet sizes, 8 fastest laps around Earth, 9 tallest things on Earth, 10 asteroid sizes, 11 most moons, 12 heartbeats, 13 hottest temperatures, 14 fastest winds, 15 biggest islands, 16 oldest animals, 17 volcanic eruptions, 18 space road trips, 19 how high things fly, 20 how slow worlds spin, 21 fast machines, 22 sea giants, 23 coldest places, 24 waterfalls, 25 heaviest teaspoons
 
 ## Eerste cijfers (24 dec 2026)
 Star sizes zonder stem 842, met stem 492, black holes met stem 310.
@@ -85,3 +85,14 @@ Star sizes zonder stem 1327, star sizes met stem 1123, black holes 1029, deepest
 | Black holes | 23 dec | 1194 |
 | Biggest things in the universe | 24 dec 13:00 | 1000 |
 | Fastest laps | 24 dec 17:00 | 989 |
+
+
+## Nieuwe tekenmotor (tools/motor), gebruik deze
+- Een video is een bestand `v/NN_naam.js`. Bekijk 11 t/m 25 als voorbeeld en maak steeds een nieuwe scene.
+- Controleblad: `node render.js v/NAAM.js blad.jpg --blad`. Video: `bash maak.sh NAAM` (komt in `shorts/`).
+- Nodig: node met playwright (Chromium), ffmpeg en python3 met numpy.
+- Geluidseffecten in `events`: beat, boom, tik, ruis, zap, toon.
+- Daarna: beeld bekijken, committen, pushen, raw-link met commit-hash testen en inplannen via Metricool.
+
+## Nog te maken (feiten eerst controleren)
+loudest sounds, fastest animals, longest rivers, most expensive materials, biggest dinosaurs, strongest bites, biggest craters, longest bridges, smallest things, biggest deserts, tallest mountains in the solar system, brightest things

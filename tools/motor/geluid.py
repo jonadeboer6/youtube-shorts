@@ -34,7 +34,7 @@ for s in S:
         elif k=='tik':add(o+e[0],tone(1500,.05,'sine',70),.12*v)
         elif k=='ruis':add(o+e[0],noise(1.6,30)*np.exp(-2.4*t(1.6)),.4*v)
         elif k=='zap':add(o+e[0],noise(.5,3)*np.exp(-9*t(.5)),.35*v)
-        elif k=='toon':add(o+e[0],tone(e[3],e[4],'tri',3),.2*v)
+        elif k=='toon':add(o+e[0],tone(*(e[3:5] if len(e)>4 else (880,.5)),'tri',3),.2*v)
     o+=s['dur']
 x=x[:int(L*sr)];x*=np.minimum(1,np.minimum(np.arange(len(x)),np.arange(len(x))[::-1])/(.05*sr));x=np.tanh(x*1.1)
 with wave.open(sys.argv[2],'wb') as f:f.setnchannels(1);f.setsampwidth(2);f.setframerate(sr);f.writeframes((x*30000).astype('<i2').tobytes())
