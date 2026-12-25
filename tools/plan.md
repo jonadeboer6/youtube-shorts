@@ -7,6 +7,7 @@
 - Elk feit controleren en elke video bekijken voor het inplannen.
 - Kwaliteit gaat voor aantal: minder dan 12 goede? Verdeel ze over de dag en zeg eerlijk hoeveel het er zijn.
 - Precies 5 hashtags: 3 over het onderwerp plus #shorts en #viral.
+- Elke video krijgt een eigen eerste reactie (firstCommentText in Metricool): korte grap over de video plus een vraag om het volgende onderwerp. Nooit dezelfde zin twee keer. Vastzetten kan alleen met de hand in YouTube.
 - Van de TikTok-posts met @intentsfestival en de branch intents-clips afblijven.
 - Weergaven per video bijhouden (onderaan) en waarschuwen als ze zakken.
 
