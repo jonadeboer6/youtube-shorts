@@ -1,6 +1,6 @@
 // Planeettexturen, herbruikbaar
 const TX={mars:()=>texture('mars',(u,v,n,m)=>{const ice=v<.06||v>.95,k=.55+.8*n;return ice?[235,225,220]:[205*k,(105+40*m)*k,62*k]},3),
-neptune:()=>texture('nep',(u,v,n,m)=>{const b=Math.sin(v*26+n*3)*.07+1,s=clamp((m-.6)*5);return[(45+40*n)*b+90*s,(95+50*n)*b+90*s,(225)*b+30*s]},5,1024,512,[3,7,16,40]),
+neptune:()=>texture('nep',(u,v,n,m)=>{const b=Math.sin(v*26+n*3)*.07+1,s=clamp((m-.6)*5);return[(45+40*n)*b+35*s,(95+50*n)*b+45*s,(205)*b+50*s]},5,1024,512,[3,7,16,40]),
 uranus:()=>texture('ura',(u,v,n)=>{const b=1+.05*Math.sin(v*14+n);return[150*b+20*n,215*b,225*b]},6,1024,512,[3,7]),
 jupiter:()=>texture('jup',(u,v,n,m)=>{const w=v+.022*(n-.5)*Math.sin(v*40),b=Math.sin(w*46)*.5+.5*Math.sin(w*83+1),k=.8+.35*n;let c=b>0?[232,208,172]:[176,112,74];c=[mix(205,c[0],Math.abs(b)),mix(165,c[1],Math.abs(b)),mix(125,c[2],Math.abs(b))];const dx=(u-.55)/.05,dy=(v-.63)/.055,q=dx*dx+dy*dy;if(q<1){const e=1-q;c=[mix(c[0],205,e+.2),mix(c[1],82,e+.2),mix(c[2],50,e+.2)]}return c.map(z=>z*k)},8,1024,512,[6,14,40,110]),
 saturn:()=>texture('sat',(u,v,n)=>{const b=Math.sin(v*50+n)*.06+Math.sin(v*23)*.07+1;return[228*b,200*b,146*b]},9,1024,512,[3,8]),
