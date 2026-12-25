@@ -1,5 +1,15 @@
 # YouTube Shorts-plan: rankingkanaal met eigen beeld
 
+## Vaste regels (sinds 25 dec 2026)
+- Elke 2 uur een Short, dag en nacht: 12 per dag. Tijden (Europe/Amsterdam): alle oneven uren, 01:00 t/m 23:00.
+- Eerst lege tijden van vandaag vullen, daarna die van morgen. Elke goede video meteen inplannen.
+- Echt verschillend: ander onderwerp, andere animatie, kleuren en opbouw. Niets herhalen.
+- Elk feit controleren en elke video bekijken voor het inplannen.
+- Kwaliteit gaat voor aantal: minder dan 12 goede? Verdeel ze over de dag en zeg eerlijk hoeveel het er zijn.
+- Precies 5 hashtags: 3 over het onderwerp plus #shorts en #viral.
+- Van de TikTok-posts met @intentsfestival en de branch intents-clips afblijven.
+- Weergaven per video bijhouden (onderaan) en waarschuwen als ze zakken.
+
 ## Short 1: klaar om te uploaden
 - Bestand: `short_01_star_sizes.mp4` (30 sec, verticaal)
 - Titel: **Ranking Most Insane Star Sizes 😳 (#1 is unreal)**
@@ -36,7 +46,6 @@ Regel: 5 tot 7 plekken, titel in twee regels, kernwoord in kleur, #1 altijd als 
 14. Ranking Hardest / Parkour Beginner Moves (alleen veilig)
 
 ## Eerste twee weken
-- Elke dag 1 Short, op een vaste tijd.
 - Kijk na 7 en 14 Shorts in YouTube Studio naar "Bekeken vs. weggeveegd" en de gemiddelde kijkduur.
 - Maak meer van de 2 beste onderwerpen en stop met de slechtste.
 
@@ -62,7 +71,17 @@ Regel: 5 tot 7 plekken, titel in twee regels, kernwoord in kleur, #1 altijd als 
 Star sizes zonder stem 842, met stem 492, black holes met stem 310.
 
 ## Beste animaties om te hergebruiken
-scenes3.py `rock` (asteroiden op ware grootte), scenes2.py `orbit` (aarde) en `tall` (hoogtes). Vaste posttijden: 13:00, 17:00, 21:00.
+scenes3.py `rock` (asteroiden op ware grootte), scenes2.py `orbit` (aarde) en `tall` (hoogtes). 
 
 ## Cijfers 24 dec 2026, 11:30
 Star sizes zonder stem 1327, star sizes met stem 1123, black holes 1029, deepest places 5, space jumps 8 (die twee zijn net nieuw). Weergaven lezen: pagina youtube.com/shorts/ID, zoek "views".
+
+## Cijfers 25 dec 2026, 11:10
+| Short | Gepost | Weergaven |
+|---|---|---|
+| Star sizes zonder stem | 23 dec | 1520 |
+| Tallest things | 24 dec 21:00 | 1316 |
+| Star sizes met stem | 23 dec | 1241 |
+| Black holes | 23 dec | 1194 |
+| Biggest things in the universe | 24 dec 13:00 | 1000 |
+| Fastest laps | 24 dec 17:00 | 989 |
