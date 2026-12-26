@@ -97,3 +97,11 @@ Star sizes zonder stem 1327, star sizes met stem 1123, black holes 1029, deepest
 
 ## Nog te maken (feiten eerst controleren)
 loudest sounds, fastest animals, longest rivers, most expensive materials, biggest dinosaurs, strongest bites, biggest craters, longest bridges, smallest things, biggest deserts, tallest mountains in the solar system, brightest things
+
+## Stand 26 dec 2026, 11:24
+
+- **Metricool-limiet bereikt**: gratis plan = 20 geplaatste posts per kalendermaand, YouTube en TikTok samen. In december geplaatst: 8 Shorts + 12 TikToks. Sinds 25 dec 21:00 geven posts de fout "You have reached your Metricool account limit". Komt op 1 januari vrij.
+- Zolang de limiet geldt: geen nieuwe video's maken. Eerst de 13 klaarliggende Shorts uit shorts/KLAAR.md plaatsen. Kijk altijd eerst of er posts met status ERROR in de planning staan.
+- Weergaven: Star sizes zonder stem 1612, Tallest 1377, Star sizes met stem 1273, Biggest things 1214, Black holes 1197, Fastest laps 1195, Planet sizes 1132 (18 uur oud), Moon replacements 1021 (22 uur), Most moons 709 (20 uur), Heartbeats 20 (16 uur), Asteroids 6 (14 uur).
+- Op 25 dec gingen er 5 Shorts online; de laatste twee kregen bijna geen weergaven. Mogelijk te veel op een dag, niet bewezen.
+- Eerste reacties via Metricool werken: gecontroleerd bij Most moons, Planet sizes en Heartbeats.
