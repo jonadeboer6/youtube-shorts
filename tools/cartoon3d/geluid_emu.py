@@ -5,7 +5,7 @@ def tok(f=95):u=tt(.28);return np.sin(2*np.pi*(f*u+3*(1-np.exp(-40*u))))*np.mini
 def trom(t,n=3,v=.3,p=0):[add(F,t+j*.17,tok(88+6*(j%2)),v,p) for j in range(n)]
 def schot(d=.6,v=.3,t=0,p=0):[add(F,t+j*.085,plof(),v*(.85+.3*g.random()),p) for j in range(int(d/.085))]
 def ren(t,d,v=.16):[add(F,t+j*.055,filt(nz(.05),lo=120,hi=1100)*np.exp(-60*tt(.05)),v,g.random()*1.4-.7) for j in range(int(d/.055))]
-bi=at('hook','birds');wo=at('hook','won');mg=at('leger','machine');sp=at('dag1','split');wa=at('val','a');ja=at('val','jams');bu=at('truck','but');em=at('uitleg','but');co=at('uitleg',"it's");fi=at('op','almost');he=at('majoor','he');de=at('huis','in');ee=at('eind','emu');gr=at('uitleg','great')-.1
+bi=at('hook','birds');wo=at('hook','won');mg=at('leger','machine');sp=at('dag1','split');wa=at('val','thousand')-.15;ja=at('val','jams');bu=at('truck','but');em=at('uitleg','but');co=at('uitleg',"it's");fi=at('op','almost');he=at('majoor','he');de=at('huis','in');ee=at('eind','emu');gr=at('uitleg','great')-.1
 muziek([(0,'jacht'),(bi-.1,'stil'),(at('hook','and'),'blij'),(a('graan'),'speel'),(a('dag1'),'jacht'),(a('val'),'mijn'),(ja-.05,'stil'),(a('truck'),'jacht'),(a('wait')-.1,'stil'),(a('uitleg'),'speel'),(a('op'),'mijn'),(fi-.1,'blij'),(a('majoor'),'speel'),(a('huis'),'mijn'),(a('eind'),'blij')])
 add(F,.02,pop(),.3);trom(.5,3,.3,.4);add(F,bi-.15,plof(),.6);trom(bi+.1,4,.45);add(F,wo,ding(84),.14);add(F,wo,pop(),.3)
 [trom(a('graan')+.4+j*.7,3,.2,(-1)**j*.5) for j in range(5)];e=at('graan','start');[add(F,e+j*.19,klets(),.13,.4*(-1)**j) for j in range(9)]

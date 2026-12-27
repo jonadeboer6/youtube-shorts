@@ -14,7 +14,7 @@ while i<n:
 y=np.concatenate(out+[np.zeros(int(.6*sr*v),'f4')]);sf.write(o+'/kort.wav',y,sr)
 sp.run(['ffmpeg','-v','error','-y','-i',o+'/kort.wav','-af',f'rubberband=tempo={v}:formant=preserved:pitchq=quality' if v!=1 else 'anull','-ar',str(sr),o+'/stem.wav'],check=True)
 import whisper
-J={'nineteen eighty':'1980','nineteen seventy':'1970','sixteen twenty eight':'1628','nineteen thirty two':'1932'}
+J={'nineteen eighty':'1980','nineteen seventy':'1970','sixteen twenty eight':'1628','nineteen thirty two':'1932','Three hundred and thirty three':'333','twenty five hundred':'2,500','Twenty thousand':'20,000','Thirty men':'30 men','thirty people':'30 people'}
 def jr(s):
     for a,b in J.items():s=s.replace(a,b)
     return s
