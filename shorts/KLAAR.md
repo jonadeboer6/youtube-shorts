@@ -239,3 +239,20 @@ Eerste reactie:
 ```
 Somebody really pulled the plug on a whole lake 🛁 Which crazy true story should I animate next?
 ```
+
+## 15. The Whale They Blew Up 🐋💥 (nieuwe cartoonstijl)
+
+[Video downloaden](https://github.com/jonadeboer6/youtube-shorts/raw/main/shorts/short_27_exploding_whale.mp4)
+
+Titel:
+```
+They Blew Up A Dead Whale With Dynamite 🐋💥
+```
+Beschrijving:
+```
+Florence, Oregon, 1970. What could possibly go wrong? #whale #history #oregon #shorts #viral
+```
+Eerste reactie:
+```
+Imagine explaining this one to your car insurance 🚗🐋 Which true story should I animate next?
+```
