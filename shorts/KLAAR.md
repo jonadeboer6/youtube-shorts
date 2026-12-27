@@ -273,3 +273,20 @@ Eerste reactie:
 ```
 64 cannons and not one person brave enough to say "uhh, your majesty?" 👑 Which epic fail should I animate next?
 ```
+
+## 17. The War Against Emus 🐦 (nieuwe cartoonstijl)
+
+[Video downloaden](https://github.com/jonadeboer6/youtube-shorts/raw/main/shorts/short_29_emu_war.mp4)
+
+Titel:
+```
+An Army Went To War With Birds… And Lost 🐦💀
+```
+Beschrijving:
+```
+The true story of the Emu War, Australia, 1932. Whose side are you on? #emu #australia #history #shorts #viral
+```
+Eerste reactie:
+```
+Emus 1, machine guns 0 🏆 Which unbelievable true story should I animate next?
+```
