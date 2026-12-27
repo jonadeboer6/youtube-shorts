@@ -105,3 +105,10 @@ loudest sounds, fastest animals, longest rivers, most expensive materials, bigge
 - Weergaven: Star sizes zonder stem 1612, Tallest 1377, Star sizes met stem 1273, Biggest things 1214, Black holes 1197, Fastest laps 1195, Planet sizes 1132 (18 uur oud), Moon replacements 1021 (22 uur), Most moons 709 (20 uur), Heartbeats 20 (16 uur), Asteroids 6 (14 uur).
 - Op 25 dec gingen er 5 Shorts online; de laatste twee kregen bijna geen weergaven. Mogelijk te veel op een dag, niet bewezen.
 - Eerste reacties via Metricool werken: gecontroleerd bij Most moons, Planet sizes en Heartbeats.
+
+## Stand 27 dec 2026, 11:24
+
+- Limiet geldt nog; alle posts van 26 dec gaven dezelfde fout. Geen nieuwe video's gemaakt.
+- De 13 klaarliggende Shorts zijn verplaatst naar 1 t/m 5 januari, om 13:00, 17:00 en 21:00 (5 jan alleen 13:00). Voorlopig 3 per dag, omdat gratis maar 20 posts per maand mag. Jona moet nog kiezen: betalen of gratis, en 3 of 12 per dag. Niet dubbel inplannen.
+- Plaatst Jona er zelf een uit shorts/KLAAR.md, haal die dan uit de planning.
+- Weergaven: Star sizes zonder stem 1720, Tallest 1383, Star sizes met stem 1297, Moon replacements 1247, Biggest things 1218, Black holes 1204, Fastest laps 1195, Planet sizes 1167, Most moons 1143, Heartbeats 43 (40 uur oud), Asteroids 13 (38 uur oud).
