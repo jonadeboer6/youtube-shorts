@@ -290,3 +290,54 @@ Eerste reactie:
 ```
 Emus 1, machine guns 0 🏆 Which unbelievable true story should I animate next?
 ```
+
+## 18. The Man Who Sold The Eiffel Tower (nieuwe cartoonstijl, video volgt)
+
+[Video downloaden](https://github.com/jonadeboer6/youtube-shorts/raw/main/shorts/short_30_eiffel_tower.mp4)
+
+Titel:
+```
+He Sold The Eiffel Tower… And It Wasn't His 🗼💰
+```
+Beschrijving:
+```
+Paris, 1925. Would you have fallen for it? #eiffeltower #paris #history #shorts #viral
+```
+Eerste reactie:
+```
+I have a very nice bridge for sale, DM me 🌉 Which legendary scam should I animate next?
+```
+
+## 19. The Craziest Marathon Ever (nieuwe cartoonstijl, video volgt)
+
+[Video downloaden](https://github.com/jonadeboer6/youtube-shorts/raw/main/shorts/short_31_marathon_1904.mp4)
+
+Titel:
+```
+The 1904 Olympic Marathon Was Pure Chaos 🏃🚗💀
+```
+Beschrijving:
+```
+St. Louis, 1904. How would you have won this race? #olympics #marathon #history #shorts #viral
+```
+Eerste reactie:
+```
+Taking a nap and still finishing 4th is my new life goal 😴🍎 Which wild sports story should I animate next?
+```
+
+## 20. The Bear Who Became A Soldier (nieuwe cartoonstijl, video volgt)
+
+[Video downloaden](https://github.com/jonadeboer6/youtube-shorts/raw/main/shorts/short_32_soldier_bear.mp4)
+
+Titel:
+```
+This Bear Was A Real Soldier In World War 2 🐻🎖️
+```
+Beschrijving:
+```
+The true story of Wojtek. Would you share a tent with him? #bear #ww2 #history #shorts #viral
+```
+Eerste reactie:
+```
+Corporal Wojtek says drop and give him 20 🐻 Which animal hero should I animate next?
+```
