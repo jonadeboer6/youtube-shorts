@@ -256,3 +256,20 @@ Eerste reactie:
 ```
 Imagine explaining this one to your car insurance 🚗🐋 Which true story should I animate next?
 ```
+
+## 16. The Warship That Sank On Its First Trip 🚢 (nieuwe cartoonstijl)
+
+[Video downloaden](https://github.com/jonadeboer6/youtube-shorts/raw/main/shorts/short_28_sunken_warship.mp4)
+
+Titel:
+```
+This Giant Warship Sank On Its First Trip 🚢😬
+```
+Beschrijving:
+```
+The true story of the Vasa, Stockholm, 1628. Would you have told the king? #vasa #ship #history #shorts #viral
+```
+Eerste reactie:
+```
+64 cannons and not one person brave enough to say "uhh, your majesty?" 👑 Which epic fail should I animate next?
+```
