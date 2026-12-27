@@ -14,10 +14,14 @@ while i<n:
 y=np.concatenate(out+[np.zeros(int(.6*sr*v),'f4')]);sf.write(o+'/kort.wav',y,sr)
 sp.run(['ffmpeg','-v','error','-y','-i',o+'/kort.wav','-af',f'rubberband=tempo={v}:formant=preserved:pitchq=quality' if v!=1 else 'anull','-ar',str(sr),o+'/stem.wav'],check=True)
 import whisper
-L=json.load(open(scr));m=whisper.load_model(os.environ.get('WHISPER','small.en'),download_root=os.environ['MODELS'])
-r=m.transcribe(o+'/stem.wav',word_timestamps=True,fp16=False,condition_on_previous_text=False,initial_prompt=' '.join(s for _,s in L).replace('nineteen eighty','1980'))
+J={'nineteen eighty':'1980','nineteen seventy':'1970','sixteen twenty eight':'1628','nineteen thirty two':'1932'}
+def jr(s):
+    for a,b in J.items():s=s.replace(a,b)
+    return s
+L=[(i,jr(s)) for i,s in json.load(open(scr))];m=whisper.load_model(os.environ.get('WHISPER','small.en'),download_root=os.environ['MODELS'])
+r=m.transcribe(o+'/stem.wav',word_timestamps=True,fp16=False,condition_on_previous_text=False,initial_prompt=' '.join(s for _,s in L))
 H=[(w['word'].strip(),float(w['start']),float(w['end'])) for g in r['segments'] for w in g['words']]
-P=[(w,id) for id,s in L for w in s.replace('nineteen eighty','1980').split()];nm=lambda s:re.sub(r'\W','',s.lower())
+P=[(w,id) for id,s in L for w in s.split()];nm=lambda s:re.sub(r'\W','',s.lower())
 T=[None]*len(P)
 for a,b,c in difflib.SequenceMatcher(None,[nm(p[0]) for p in P],[nm(q[0]) for q in H],autojunk=False).get_matching_blocks():
     for k in range(c):T[a+k]=H[b+k][1:]
