@@ -112,3 +112,7 @@ loudest sounds, fastest animals, longest rivers, most expensive materials, bigge
 - De 13 klaarliggende Shorts zijn verplaatst naar 1 t/m 5 januari, om 13:00, 17:00 en 21:00 (5 jan alleen 13:00). Voorlopig 3 per dag, omdat gratis maar 20 posts per maand mag. Jona moet nog kiezen: betalen of gratis, en 3 of 12 per dag. Niet dubbel inplannen.
 - Plaatst Jona er zelf een uit shorts/KLAAR.md, haal die dan uit de planning.
 - Weergaven: Star sizes zonder stem 1720, Tallest 1383, Star sizes met stem 1297, Moon replacements 1247, Biggest things 1218, Black holes 1204, Fastest laps 1195, Planet sizes 1167, Most moons 1143, Heartbeats 43 (40 uur oud), Asteroids 13 (38 uur oud).
+
+## Stand 27 dec 2026, 15:15
+- De eigenaar wil alle klare video's zelf krijgen en zelf plaatsen. Nieuwe video's dus sturen met titel, beschrijving en eerste reactie, en niet in januari inplannen.
+- Nieuwe stijl: cartoon-verhalen in 3D, zie `cartoon3d/README.md`. Eerste video: short 26, Lake Peigneur (1980). Dit onderwerp niet herhalen.

@@ -222,3 +222,20 @@ Eerste reactie:
 ```
 Mondays on Venus must be brutal 😩 Which planet fact should get its own video?
 ```
+
+## 14. The Lake That Disappeared In 1980 😳 (nieuwe cartoonstijl)
+
+[Video downloaden](https://github.com/jonadeboer6/youtube-shorts/raw/main/shorts/short_26_disappearing_lake.mp4)
+
+Titel:
+```
+This Drill Made An Entire Lake Disappear 😳
+```
+Beschrijving:
+```
+The true story of Lake Peigneur, Louisiana, 1980. Would you have stayed on the rig? #history #lake #story #shorts #viral
+```
+Eerste reactie:
+```
+Somebody really pulled the plug on a whole lake 🛁 Which crazy true story should I animate next?
+```
