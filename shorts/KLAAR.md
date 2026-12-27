@@ -308,7 +308,7 @@ Eerste reactie:
 I have a very nice bridge for sale, DM me 🌉 Which legendary scam should I animate next?
 ```
 
-## 19. The Craziest Marathon Ever (nieuwe cartoonstijl, video volgt)
+## 19. The Craziest Marathon Ever (nieuwe cartoonstijl)
 
 [Video downloaden](https://github.com/jonadeboer6/youtube-shorts/raw/main/shorts/short_31_marathon_1904.mp4)
 
