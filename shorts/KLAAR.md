@@ -291,7 +291,7 @@ Eerste reactie:
 Emus 1, machine guns 0 🏆 Which unbelievable true story should I animate next?
 ```
 
-## 18. The Man Who Sold The Eiffel Tower (nieuwe cartoonstijl, video volgt)
+## 18. The Man Who Sold The Eiffel Tower (nieuwe cartoonstijl)
 
 [Video downloaden](https://github.com/jonadeboer6/youtube-shorts/raw/main/shorts/short_30_eiffel_tower.mp4)
 
