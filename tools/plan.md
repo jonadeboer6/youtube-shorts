@@ -116,3 +116,10 @@ loudest sounds, fastest animals, longest rivers, most expensive materials, bigge
 ## Stand 27 dec 2026, 15:15
 - De eigenaar wil alle klare video's zelf krijgen en zelf plaatsen. Nieuwe video's dus sturen met titel, beschrijving en eerste reactie, en niet in januari inplannen.
 - Nieuwe stijl: cartoon-verhalen in 3D, zie `cartoon3d/README.md`. Eerste video: short 26, Lake Peigneur (1980). Dit onderwerp niet herhalen.
+
+## Stand 28 dec 2026, 11:25
+- **Patroon: alleen de eerste 3 uploads van een dag krijgen weergaven.** 23 dec: 5 geplaatst, nr. 4 en 5 bleven op 5 en 8. 24 dec: 3 geplaatst, alle 3 goed (1100-1300). 25 dec: 5 geplaatst, nr. 4 en 5 bleven op 48 en 14. 27 dec: 7 geplaatst, eerste 3 kregen 341, 628 en 1052, de laatste 4 kregen 2 tot 4. Niet officieel bevestigd door YouTube, wel 4 dagen op rij gezien. Advies: hoogstens 3 per dag, over de dag verspreid.
+- Weergaven: Lake Peigneur 1052 (16 uur oud, eerste cartoon, snelste start), Fastest winds 628 (20 uur), Hottest 341 (20 uur), Whale 3, Vasa 2, Emu 4 (12 uur), Eiffel 2 (10 uur). Ouder: Planet sizes 1280, Moon replacements 1253, Most moons 1139, Heartbeats 48, Asteroids 14.
+- De eigenaar plaatste Hottest temperatures en Fastest winds zelf. Die staan ook nog in Metricool op 2 januari (13:00 en 21:00): dubbel.
+- Nog niet geplaatst: marathon 1904 en 11 rankings. Wacht op stem: soldaat-beer.
+- Metricool geeft geen kijkduur per video (leeg veld).
